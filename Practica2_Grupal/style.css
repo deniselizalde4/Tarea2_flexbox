@@ -1,0 +1,56 @@
+*{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#general{
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+}
+.Postres, .Tarta
+{
+    width: 250px;
+    flex-direction: row;
+    border: 2px solid #f2d5a2;
+    padding: 20px;
+    border-radius: 20px;
+    background: #fdf2df;
+}
+
+.imagen{
+    width: 100%;
+    max-width: 300px;
+    height: 180px;
+    margin: 0 auto;
+    display: block;
+    border-radius: 15px;
+    object-fit: cover;
+}
+h1, h2, p{
+    text-align: center;
+    margin: 10px 0;
+}
+@media (max-width: 700px){
+    #general{
+        flex-direction: column;
+    }
+
+    .genralizada, .genrl{
+        width: 100%;
+    }
+}
+@media (min-width: 979px){
+    #general{
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .Postres, .Tarta{
+        width: 40%;
+    }
+}
